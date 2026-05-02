@@ -1,0 +1,116 @@
+body {
+    font-family: "Comfortaa", sans-serif;
+    background: #f5f7fa;
+}
+
+/* HEADER */
+.header {
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+    color: white;
+    padding: 15px 25px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* INPUT FORM */
+.input-form {
+    display: flex;
+    justify-content: space-around;
+    width: 95%;
+    margin: 20px auto;
+    border-radius: 12px;
+    background: white;
+    box-shadow: 0px 8px 20px rgba(0,0,0,0.1);
+    padding: 20px;
+}
+
+.inputs {
+    width: 30%;
+}
+
+#click-here-button {
+    background-color: white;
+    color: #4facfe;
+    font-size: large;
+    font-weight: 600;
+    border-radius: 8px;
+    padding: 10px 20px;
+    transition: 0.3s;
+}
+
+#click-here-button:hover {
+    background: #4facfe;
+    color: white;
+}
+/* CARDS */
+.cards {
+    display: flex;
+    width: 95%;
+    margin: 20px auto;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    border-radius: 15px;
+    height: 150px;
+    flex: 1;
+    box-shadow: 0px 6px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card-body {
+    color: #333;
+    text-align: center;
+    padding-top: 30px;
+    font-size: 18px;
+}
+
+/* TABLE */
+.Transaction-table {
+    width: 95%;
+    margin: 20px auto;
+    border-radius: 10px;
+    overflow: hidden;
+    background: white;
+    box-shadow: 0px 6px 15px rgba(0,0,0,0.1);
+}
+
+#header-row {
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+}
+
+#header-row th {
+    padding: 15px;
+    color: white;
+}
+
+/* DELETE BUTTON */
+.delete-button {
+    background: #ff4d4d;
+    border: none;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    color: white;
+    transition: 0.3s;
+}
+
+.delete-button:hover {
+    background: red;
+    transform: scale(1.1);
+}
+.solid-circle {
+    height: 750px;
+    width: 750px;
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+    border-radius: 50%;
+    position: absolute;
+    right: -375px;
+    top: -120px;
+}
